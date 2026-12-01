@@ -123,11 +123,11 @@ const stages = [
     slug: 'heuristic-evaluation',
     title: 'Heuristic evaluation',
     dates: '1 December',
-    status: 'active',
+    status: 'done',
     summary:
       'Conduct a thorough heuristic evaluation of an assigned peer group’s functional prototype using Nielsen’s 10 Usability Heuristics, compiling a structured evaluation report with severity ratings and constructive redesign recommendations.',
     blurb: 'Heuristic evaluation and severity rating of assigned peer prototype.',
-    report: null,
+    report: 'https://drive.google.com/file/d/1Bqy45slhhLnrJwppxwChgZqxw8wPdCxr/view?usp=sharing',
     objectives: [
       'Install and run the assigned colleagues’ interactive prototype following their startup instructions',
       'Inspect the interface against Nielsen’s 10 Usability Heuristics across all supported user scenarios',
@@ -138,20 +138,34 @@ const stages = [
     ],
     deliverables: [
       'Heuristic Evaluation Report with formatted findings table, severity assessments, and screenshot annotations',
-      'Delivery by email to peer group and professor (tir@fct.unl.pt): 1 December',
     ],
   },
   {
     id: 6,
     slug: 'evaluation-results',
-    title: 'Evaluation results and presentation/discussion',
-    dates: 'TBA',
-    status: 'upcoming',
-    summary: 'Receive and analyze the peer evaluation report, document design iterations, and prepare final project presentation.',
-    blurb: 'Consolidate evaluation findings and deliver final project presentation.',
+    title: 'Evaluation results and presentation of the final project',
+    dates: '6 December',
+    status: 'active',
+    summary:
+      'Plan the last corrections and improvements to 2Gether from the Stage 5 heuristic evaluation results, fix the essential problems starting with the most severe, and present and demonstrate the final project, justifying our design decisions.',
+    blurb: 'Evaluation follow-up, final fixes, and the project demo.',
     report: null,
-    objectives: ['TBA'],
-    deliverables: ['TBA'],
+    objectives: [
+      'List the problems pointed out by the heuristic evaluators and propose solutions, or justify our design decisions where we do not agree with them',
+      'Add other problems found in the meantime, with their respective solutions',
+      'Fix the essential problems, starting with the severe ones',
+      'Prepare the mandatory demo: explain the objectives of the application and the characteristics of the target users',
+      'Give a guided tour through the interface using concrete examples from our scenarios, highlighting relevant details and justifying design decisions',
+      'Let the professor try the interface and answer questions about our design options and development process, justifying our decisions',
+      'Bring the system ready to use for the demonstration session',
+      'Update the project site so the results from all stages are available, including the Stage 5 report we received and the one we created',
+    ],
+    deliverables: [
+      'List of problems pointed out by the heuristic evaluators with proposed solutions and design justifications, plus other problems found and their solutions, stating which were fixed after the evaluation',
+      'Project presentation and live demonstration of the system (mandatory): objectives, target users, guided scenario tour and hands-on trial',
+      'Updated project web site with the results from all stages, including both Stage 5 reports (received and produced)',
+      'Delivery: 6 December',
+    ],
   },
 ]
 
