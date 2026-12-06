@@ -17,7 +17,6 @@ const members = [
         status: 'done',
         report: 'https://drive.google.com/file/d/183WBO7fEG9ciS8DCIOppwEvNkkt7ebaE/view?usp=sharing',
       },
-      { id: 'm1-a2', title: 'TBA', description: 'Assignment details to be announced.', dueDate: 'TBA', status: 'tba', report: null },
     ],
   },
   {
@@ -34,7 +33,6 @@ const members = [
         status: 'done',
         report: 'https://drive.google.com/file/d/1g8ZgvXz5mU6FT6QR6doSGHeysRQqwXNv/view?usp=sharing',
       },
-      { id: 'm2-a2', title: 'TBA', description: 'Assignment details to be announced.', dueDate: 'TBA', status: 'tba', report: null },
     ],
   },
   {
@@ -51,7 +49,6 @@ const members = [
         status: 'done',
         report: 'https://drive.google.com/file/d/182aw4vS3WuPSD837SyBjC_Yok-gdkeUV/view?usp=sharing',
       },
-      { id: 'm3-a2', title: 'TBA', description: 'Assignment details to be announced.', dueDate: 'TBA', status: 'tba', report: null },
     ],
   },
   {
@@ -68,7 +65,6 @@ const members = [
         status: 'done',
         report: 'https://drive.google.com/file/d/1dEB9G58JLo2yN502NMf57DDoJ5LsnCzU/view?usp=sharing',
       },
-      { id: 'm4-a2', title: 'TBA', description: 'Assignment details to be announced.', dueDate: 'TBA', status: 'tba', report: null },
     ],
   },
 ]

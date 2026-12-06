@@ -145,11 +145,11 @@ const stages = [
     slug: 'evaluation-results',
     title: 'Evaluation results and presentation of the final project',
     dates: '6 December',
-    status: 'active',
+    status: 'done',
     summary:
       'Plan the last corrections and improvements to 2Gether from the Stage 5 heuristic evaluation results, fix the essential problems starting with the most severe, and present and demonstrate the final project, justifying our design decisions.',
     blurb: 'Evaluation follow-up, final fixes, and the project demo.',
-    report: null,
+    report: 'https://drive.google.com/file/d/1MV768iEpS-o_PdPFlPX5hj6npyUE1Vab/view?usp=sharing',
     objectives: [
       'List the problems pointed out by the heuristic evaluators and propose solutions, or justify our design decisions where we do not agree with them',
       'Add other problems found in the meantime, with their respective solutions',
