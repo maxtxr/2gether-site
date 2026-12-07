@@ -96,11 +96,7 @@ const stages = [
     builds: [
       {
         label: 'Download Standalone Android App (.apk)',
-        url: 'https://github.com/maxtxr/2gether-app/releases/download/v1.0.0/2gether-app.apk',
-      },
-      {
-        label: 'Source Code Package (.zip)',
-        url: 'https://github.com/maxtxr/2gether-app/releases/download/v1.0.0/2gether-app_stage4.zip',
+        url: 'https://expo.dev/accounts/maxtxr/projects/2gether/builds/5bc87946-f39c-4226-bf41-138ebdf41d11',
       },
     ],
     objectives: [
